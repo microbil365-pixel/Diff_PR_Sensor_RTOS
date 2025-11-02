@@ -1,0 +1,26 @@
+﻿.vscode/
+.idea/
+build/
+out/
+Debug/
+Release/
+*.map
+*.elf
+*.axf
+*.bin
+*.hex
+*.o
+*.obj
+*.log
+# Keil / IAR / CubeIDE
+RTE/
+Listings/
+Objects/
+.settings/
+.cproject
+.project
+EWARM/
+*.uvoptx
+*.uvguix
+*.ewp
+*.eww
